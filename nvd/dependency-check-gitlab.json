@@ -22,8 +22,8 @@
                         "url": "https://github.com/dependency-check/DependencyCheck/"
         },
 
-        "end_time": "2026-11-17T10:12:24",
-                "start_time": "2026-11-17T10:12:24",
+        "end_time": "2026-11-24T12:09:00",
+                "start_time": "2026-11-24T12:09:00",
                 "status":  "success"  ,
                 "type": "dependency_scanning"
 
@@ -39,7 +39,7 @@
                         "package": {
                             "name": "org.clojure:clojure"
                         },
-                        "version": "1.12.6"
+                        "version": "1.12.7"
 
                                                                                                                     }
 ,                    {
