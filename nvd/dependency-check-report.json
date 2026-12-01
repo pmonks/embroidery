@@ -5,11 +5,11 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-24T12:08:50Z"
+                "timestamp": "2026-12-01T18:17:55Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-24T11:17:22Z"
+                "timestamp": "2026-12-01T18:17:31Z"
             }
         ]
 
@@ -17,7 +17,7 @@
     },
     "projectInfo": {
         "name": "com.github.pmonks\/embroidery 1.0.68-SNAPSHOT",
-        "reportDate": "2026-11-24T12:09:00.288493649Z",
+        "reportDate": "2026-12-01T18:18:04.246193483Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
